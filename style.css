@@ -2,7 +2,7 @@
     --color-green: rgba(7, 233, 7, 0.959);
     --color-dark: #060606;
 
-    --body-bg: rgb(169, 140, 140);
+    --body-bg: rgb(255, 255, 255);
     --text-color: var(--color-dark);
     --border-color:var(--color-dark);
 
@@ -160,7 +160,7 @@ header .header{
     padding: 2rem;
     /* gap: 200px; */
     box-shadow: var(--shadow);
-    border-radius: 1%;
+    border-radius: 30px 50px 50px 100px;
    }
 
 .left {
@@ -286,6 +286,7 @@ header .header{
     /* background: var(--color-green); */
     background: linear-gradient(pink, yellow);
     padding: 7rem 0;
+    border-radius: 30px 50px 50px 100px
 }
 .about .myImg {
    width: 100%;
